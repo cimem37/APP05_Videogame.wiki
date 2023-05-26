@@ -97,4 +97,4 @@ Improvement : Additional Levels or Game Modes: Expanding the game with multiple 
 
 Limitation : Missing High Scores and Leader boards: Incorporating a high score system and online leader boards can introduce a competitive element to the game. Players can strive to achieve higher scores and compare their performance with other players globally. This can add replay value and motivate players to improve their skills( as of no multiplayer yet developed )
 
-Limitation : Lifebar 
+Limitation : Lifebar  tends to be limited to 10 hits ( as 10% each ) limiting the hits to maximum 10 ( hard for first timers ) 
